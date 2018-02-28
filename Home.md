@@ -58,23 +58,31 @@ this function will detecting duplicated file just in the recent folder, when you
 doc.txt
 doc 01.txt
 doc 02.txt
-doc 03.txt
-doc 04.txt
-doc 05.txt
-doc 06.txt
-doc 07.txt
-doc 08.txt
 ```
-this application will specify that ```doc.txt``` will keep to your computer, and the rest as follows:
+or  
+```
+doc 01.txt
+doc 01_0.txt
+doc 01_1.txt
+doc 01_2.txt
+doc 02.txt
+doc 02_0.txt
+doc 02_1.txt
+doc 02_2.txt
+```
+this application will specify that ```doc.txt``` or ```doc 01.txt and doc 02.txt``` will keep to your computer, and the rest as follows:
 ```
 doc 01.txt
 doc 02.txt
-doc 03.txt
-doc 04.txt
-doc 05.txt
-doc 06.txt
-doc 07.txt
-doc 08.txt
+```
+or
+```
+doc 01_0.txt
+doc 01_1.txt
+doc 01_2.txt
+doc 02_0.txt
+doc 02_1.txt
+doc 02_2.txt
 ```
 __will deleted permanently__  
 
