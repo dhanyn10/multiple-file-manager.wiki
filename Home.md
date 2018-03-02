@@ -49,7 +49,7 @@ library - file-01 collection.pdf
 library - file-02 collection.pdf    
 library - file-03 collection.pdf    
 ```
-for this function, you don't have to fill all ```before``` and ```after``` input field.
+for this function, you don't must to fill all ```before``` and ```after``` input field.
   
 ## Manage Multiple File
 1. __Delete Duplicated File__ : deleting any file which detected as duplicated file.  
